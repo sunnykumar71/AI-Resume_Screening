@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+pandas
+numpy
+scikit-learn
+sentence-transformers
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pyjwt
+passlib[bcrypt]
+bcrypt
+email-validator
+google-genai
